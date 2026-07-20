@@ -21,6 +21,6 @@ This project focuses on the deployment, configuration, and integration of the op
 ## 📊 Deployment Visuals
 Here is a view of the implementation environment from the project:
 
-![Wazuh Dashboard Setup](1.png)
+![Wazuh Dashboard Setup](10.png)
 
 *(For the complete step-by-step walkthrough, configuration steps, and additional implementation screenshots, please reference the full project files listed in the repository above.)*
